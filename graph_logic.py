@@ -1,3 +1,4 @@
+# Revisado para avaliação
 def connected(graph, a, b):
     """
     Retorna True se existe um caminho entre 'a' e 'b' no grafo.
