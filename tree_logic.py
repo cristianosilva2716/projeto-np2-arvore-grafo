@@ -1,3 +1,4 @@
+# Ajuste final para avaliação
 # tree_logic.py
 
 class Node:
